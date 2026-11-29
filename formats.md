@@ -157,8 +157,9 @@ holds only what the author writes:
 - **function** is the class of a user need, the question it answers (STATUS, TRACE, ..., USE;
   user-needs.md); a requirement below takes it from its parent into `mfunction` where its own is
   empty. A rule has the function `rules`: no user need stands above it.
-- **feature** is given on r2; r5 takes it from its parent into `mfeature`. A rule has as feature
-  the step of the loops of harness.md it holds in: ticket, writing, review, merge, baseline or
+- **feature** may stand on every level from r1 to r7; it may be left out or be `''`. A requirement
+  below takes it from its parent into `mfeature` where its own is empty. A rule has as feature the
+  step of the loops of harness.md it holds in: ticket, writing, review, merge, baseline or
   maintenance.
 - **component** names the part of the breakdown that meets a requirement. What it means depends
   on the level: on r3 the subsystem, by its repo; on r5 and r6 the component of r6; on r7 the
@@ -1205,3 +1206,4 @@ review, which code does not pass on its own.
 | 56.1.1 | 2026-11-24 | Ids: the document of a subsystem is unique within its folder | #722 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 57.1.1 | 2026-11-24 | Fields: component on r5; Breakdown; Software architecture: r6 at least a description, requirements optional, the component named by the software requirement; Software design: optional; Test cases: r6tc, r6tp, r6tr and r7tc, r7tp, r7tr optional like r6 and r7 | #724 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 58.1.1 | 2026-11-24 | Table of the levels: "with the allocation" removed | #726 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 59.1.1 | 2026-11-29 | Fields: feature on every level from r1 to r7, optional, `''` allowed | #731 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
