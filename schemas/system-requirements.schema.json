@@ -30,7 +30,6 @@
         "required": [
           "object_key",
           "object_text",
-          "feature",
           "status",
           "verification_method",
           "platform_launch",
@@ -58,8 +57,7 @@
             "minLength": 1
           },
           "feature": {
-            "type": "string",
-            "minLength": 1
+            "type": "string"
           },
           "source_ids": {
             "type": "array",
