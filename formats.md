@@ -530,23 +530,32 @@ results:
 - a failed criterion is a block of `result` and `note`, so that the author knows what to change; a
   passed one may have a note as well, else it is just `passed`
 - `revision` is the commit of what is reviewed: the review counts for it only (SYS_75)
-- `file` is the file that holds the targets, by its path from the root of the repo, where an id
-  stands in more than one file of the repo - such as `SR_1` of two subsystems in one code repo;
-  elsewhere it is left out
+- `file`, in the head, is the file that holds the targets of all its results, by its path from the
+  root of the repo, where an id stands in more than one file of the repo - such as `SR_1` of two
+  subsystems in one code repo; elsewhere it is left out. Targets in two such files are two reviews.
+  Up to version 59.1.1 of this document, `file` stood in each result; those results stay as they
+  are
 - the reviewer is not the author of what is reviewed (PROC_15)
 - a revision and a time are written in quotes: unquoted, YAML reads `7215683` as a number
 - a note with `: ` in it is written in quotes: unquoted, YAML reads a new key
 
-**Decision**: a result names the file of its targets where their id is not unique in the repo.
+**Decision**: a review names the file of its targets once, in its head, where their id is not
+unique in the repo.
 
 **Why**: an id is unique together with its subsystem and its document (Ids); in a code repo that
 holds several subsystems, `SR_1` stands in each of them. Without the file, a result of the one
 could not be told from a result of the other.
 
+Once in the head: the file is the same for every result of a review; in each result, it stood
+there as often as there are results.
+
 **Rejected**:
 
-- the file in every result - every result so far would change after its merge, which a record
-  must not
+- the file in every review, also where the ids are unique - every review so far would change after
+  its merge, which a record must not
+- the file in each result (up to version 59.1.1) - the same path repeated in every result
+- the results written so replaced by new reviews in the new form - they still hold as evidence;
+  a review is replaced only where it no longer does
 - ids unique in the whole repo, the software requirements of a second subsystem counting on from
   the first - the id of a requirement would depend on the subsystems beside it
 
@@ -1205,3 +1214,4 @@ review, which code does not pass on its own.
 | 57.1.1 | 2026-11-24 | Fields: component on r5; Breakdown; Software architecture: r6 at least a description, requirements optional, the component named by the software requirement; Software design: optional; Test cases: r6tc, r6tp, r6tr and r7tc, r7tp, r7tr optional like r6 and r7 | #724 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 58.1.1 | 2026-11-24 | Table of the levels: "with the allocation" removed | #726 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 59.1.1 | 2026-11-29 | Fields: feature on every level from r1 to r7, optional, `''` allowed | #731 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 60.1.1 | 2026-11-30 | Reviews: file once in the head of a review result | #730 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
