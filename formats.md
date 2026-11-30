@@ -158,9 +158,7 @@ holds only what the author writes:
   user-needs.md); a requirement below takes it from its parent into `mfunction` where its own is
   empty. A rule has the function `rules`: no user need stands above it.
 - **feature** may stand on every level from r1 to r7; it may be left out or be `''`. A requirement
-  below takes it from its parent into `mfeature` where its own is empty. A rule has as feature the
-  step of the loops of harness.md it holds in: ticket, writing, review, merge, baseline or
-  maintenance.
+  below takes it from its parent into `mfeature` where its own is empty.
 - **component** names the part of the breakdown that meets a requirement. What it means depends
   on the level: on r3 the subsystem, by its repo; on r5 and r6 the component of r6; on r7 the
   module, by its path in the code (section Breakdown).
