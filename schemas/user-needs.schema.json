@@ -61,6 +61,9 @@
             "type": "string",
             "pattern": "^[A-Z]+$"
           },
+          "feature": {
+            "type": "string"
+          },
           "priority": {
             "type": "string"
           },
