@@ -65,6 +65,11 @@
       "type": "string",
       "pattern": "^[0-9a-f]{7,40}$"
     },
+    "file": {
+      "type": "string",
+      "pattern": "^[^/].*\\.ya?ml$",
+      "description": "the file that holds the targets of all its results, by its path from the root of the repo; only where an id stands in more than one file of the repo (formats.md, Reviews)"
+    },
     "results": {
       "type": "array",
       "minItems": 1,
@@ -95,7 +100,7 @@
           "file": {
             "type": "string",
             "pattern": "^[^/].*\\.ya?ml$",
-            "description": "the file that holds the targets, by its path from the root of the repo; only where an id stands in more than one file of the repo (formats.md, Reviews)"
+            "description": "the file that holds the targets, in each result: the form up to formats.md 59.1.1; a result written since names it in the head (formats.md, Reviews)"
           },
           "revision": {
             "type": "string",
