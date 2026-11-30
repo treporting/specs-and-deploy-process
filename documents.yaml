@@ -69,7 +69,7 @@ documents:
   verification_method: [review]
 - name: sbom/sbom.md
   type: document
-  object_version: '4.1.1'
-  object_hash: 'e50d056'
+  object_version: '5.1.1'
+  object_hash: 'e02d187'
   status: completed
   verification_method: [generated]
