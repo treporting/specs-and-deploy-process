@@ -94,7 +94,10 @@ baseline of a code repo, its label a semantic version, such as `1.2.0` (PROC_6).
 | treporting | 1_tools | specs-and-deploy-process T046 | tools T046.0 |
 | treporting | 1_demo | | |
 | treporting | 2_selfhosted | | |
+| treporting | 2_demo | | |
 | treporting | 2_tools | | |
+| treporting | 3_selfhosted | | |
+| treporting | 3_demo | | |
 | treporting | 3_tools | | |
 | treporting | 4_selfhosted | | |
 
@@ -285,3 +288,4 @@ as soon as possible (PROC_7)
 | 36.1.1 | 2026-11-19 | Levels: oc1 and oc2 | #688 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 37.1.1 | 2026-11-23 | Table rules: PROC_23, a link and an obsolete object | #711 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 38.1.1 | 2026-11-24 | Table maturity: steps 5 and 10 left out without requirements of r6, steps 6 and 9 without r7 | #724 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 39.1.1 | 2026-12-03 | Platform and launches: 2_demo, 3_selfhosted, 3_demo | #742 | Claude Opus 5.5, author; Mathias Fischer, reviewer |

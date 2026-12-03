@@ -13,9 +13,9 @@ documents:
 - name: harness.md
   type: explanation
   level: rules
-  object_version: '38.1.1'
+  object_version: '39.1.1'
   object_hash: '6019b54'
-  status: approved
+  status: draft
   verification_method: [review]
 - name: devops.md
   type: document
