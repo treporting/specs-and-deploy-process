@@ -37,8 +37,8 @@ documents:
   verification_method: [review]
 - name: formats.md
   type: document
-  object_version: '60.1.1'
-  object_hash: '256b027'
+  object_version: '61.1.1'
+  object_hash: 'a0eca7d'
   status: approved
   verification_method: [review]
 - name: reviews/README.md
