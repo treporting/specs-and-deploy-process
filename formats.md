@@ -703,9 +703,11 @@ revision of this repo holds them with the new keys.
   and in `interface` the interface it is met over, where there is one
 - a rationale and a decision have a `status`, as a requirement has; a requirement names one as
   uplink, as it names any uplink, once it is approved
+- an interface is named by its kind, then the subsystem that offers it and the one that uses it:
+  `<kind> <offers> - <uses>`, e.g. `REST API reporter-trace - viewer-trace, mcp-trace`; several that
+  use it are separated by commas
 - each interface has a section of its own in `architecture/system-architecture.md`,
-  `### ARC_n <name> (<subsystem> → <subsystem>)`, that describes it; its requirements stand in
-  `requirements`, not there
+  `### ARC_n <name>`, that describes it; its requirements stand in `requirements`, not there
 
 A system requirement is broken down into requirements of the architecture.
 Each subsystem that contributes to it gets one, with its share.
@@ -713,7 +715,6 @@ That requirement names the system requirement as uplink, and the subsystem in `c
 Which subsystems a system requirement stands on follows from these requirements.
 
 An interface on r3 is logical: what two subsystems exchange, and for what.
-How it is carried - a Go interface, REST, a file - is a matter of the design.
 Two subsystems may have several interfaces. `interface` names one by the name its section in
 system-architecture.md is headed with.
 
@@ -754,7 +755,7 @@ in B:  func Reviews(wp) []Review // has to hand the revision too
   source_ids: [SYS_y@1.1.1]
 - object_key: ARC_c
   component: B
-  interface: Source              # their interface, A → B
+  interface: Source B - A        # their interface, B offers it, A uses it
   object_text: 'hand each review with the revision it reviewed'
   source_ids: [SYS_y@1.1.1]
 ```
@@ -828,6 +829,8 @@ every other object of the list.
 - a requirement of the software architecture names a software requirement, a rationale or a
   decision as uplink, or gives a rationale; it names in `component` the component that meets it,
   and in `interface` the interface it is met over, where there is one
+- an interface between components is named as one between subsystems, by the components:
+  `<kind> <offers> - <uses>`
 
 **Decision**: r6 is at least the description of the components in `software-architecture.md`;
 requirements of the software architecture are optional.
@@ -1215,3 +1218,4 @@ review, which code does not pass on its own.
 | 58.1.1 | 2026-11-24 | Table of the levels: "with the allocation" removed | #726 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 59.1.1 | 2026-11-29 | Fields: feature on every level from r1 to r7, optional, `''` allowed | #731 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 60.1.1 | 2026-11-30 | Reviews: file once in the head of a review result | #730 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 61.1.1 | 2026-12-05 | System architecture, Software architecture: an interface named by its kind, then who offers it and who uses it; the heading of its section the name alone | #744 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
