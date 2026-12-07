@@ -246,6 +246,10 @@ A baseline labels, groups and identifies several work products.
 - DOORS: several modules, each at its own revision, are completed by a date and grouped with the
   label "valid for release x.y.z", for instance in the comment of the DOORS baseline.
 - GIT: several files are completed by a date and grouped with the tag "library x.y.z".
+- SVN: a revision holds the whole repository. A directory at a revision groups the files below it.
+  Each file has its content at that revision, e.g. `trunk@1234`. A copy into `tags` can name this
+  group. A copy into a separate folder (branch) can name this group, e.g. `releases/library-1.2.3`.
+  Without a copy, an external delivery list names it, e.g. `library 1.2.3 = trunk@1234`.
 
 The labels *release* (product) and *library* (part of it) form the baselines.
 
@@ -335,3 +339,4 @@ For each part, the assessment goes on to what most tools leave out:
 | 3.1.1 | 2026-10-30 | Open; Change history | #323 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 4.1.1 | 2026-11-13 | specs-and-deploy named by the repo it means now | #641 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 5.1.1 | 2026-11-23 | Link check: no entry of the allocation | #714 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 6.1.1 | 2026-12-07 | Baseline: SVN | #746 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
