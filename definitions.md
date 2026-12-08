@@ -10,6 +10,10 @@ that items can be stored in. It should not delete items once stored, it gives re
 items, and it can create a baseline: a label for a selected group of items, each at a certain
 revision.
 
+The requirements and the architecture also call a system a **store** where they name where a
+work product is kept, and a **tool** where they name what a user works in, e.g. the store of a
+requirements specification is the DOORS it is kept in.
+
 A revision is unique within its system. Different systems name it differently: SVN a revision,
 GIT a commit id, DOORS a baseline, JIRA a change id per issue, CODEBEAMER a version per item. A
 system returns an item by its revision.
@@ -341,3 +345,4 @@ For each part, the assessment goes on to what most tools leave out:
 | 5.1.1 | 2026-11-23 | Link check: no entry of the allocation | #714 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 6.1.1 | 2026-12-07 | Baseline: SVN | #746 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 7.1.1 | 2026-12-07 | Baseline: SVN, folder instead of directory | #748 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 8.1.1 | 2026-12-08 | System: also called a store or a tool | #750 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
