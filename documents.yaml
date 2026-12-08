@@ -26,8 +26,8 @@ documents:
 - name: definitions.md
   type: document
   object_version: '8.1.1'
-  object_hash: '03c9dd8'
-  status: draft
+  object_hash: '86b3ffe'
+  status: approved
   verification_method: [review]
 - name: standards.md
   type: document
