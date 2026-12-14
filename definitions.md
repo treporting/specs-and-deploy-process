@@ -112,7 +112,7 @@ subprojects called LProjects. Every LProject has its own process and milestones;
 library.
 
 An LProject belongs to the RProject it was split off from and stays for the life of it: a control
-unit is a subsystem of one vehicle project and outlives its releases. A release and a library are
+unit is a subsystem of one RProject and outlives its releases. A release and a library are
 two branches beside one another, not one inside the other - spans of time, each at its own pace.
 Which library a release was delivered with is therefore not read off the two; the baseline says
 it, because it names both.
@@ -346,3 +346,4 @@ For each part, the assessment goes on to what most tools leave out:
 | 6.1.1 | 2026-12-07 | Baseline: SVN | #746 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 7.1.1 | 2026-12-07 | Baseline: SVN, folder instead of directory | #748 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 8.1.1 | 2026-12-08 | System: also called a store or a tool | #750 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 9.1.1 | 2026-12-14 | Project: a control unit is a subsystem of one RProject | #754 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
