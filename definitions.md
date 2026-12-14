@@ -106,13 +106,16 @@ Organization
         └── LProject ─── Library    a set of requirements is implemented
 ```
 
+An RProject, a release project, is the project on the level of the system requirements, which
+are marked with a release.
+
 Requirements and tests are defined and realized with their own process and milestones; a full
 cycle is a release. The architecture breaks a system down into subsystems, which are realized in
 subprojects called LProjects. Every LProject has its own process and milestones; a full cycle is a
 library.
 
 An LProject belongs to the RProject it was split off from and stays for the life of it: a control
-unit is a subsystem of one vehicle project and outlives its releases. A release and a library are
+unit is a subsystem of one RProject and outlives its releases. A release and a library are
 two branches beside one another, not one inside the other - spans of time, each at its own pace.
 Which library a release was delivered with is therefore not read off the two; the baseline says
 it, because it names both.
@@ -346,3 +349,4 @@ For each part, the assessment goes on to what most tools leave out:
 | 6.1.1 | 2026-12-07 | Baseline: SVN | #746 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 7.1.1 | 2026-12-07 | Baseline: SVN, folder instead of directory | #748 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 8.1.1 | 2026-12-08 | System: also called a store or a tool | #750 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 9.1.1 | 2026-12-14 | Project: an RProject is a release project; a control unit is a subsystem of one RProject | #754 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
