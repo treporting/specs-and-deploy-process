@@ -498,7 +498,7 @@ its kind requires it.
 | Group | Fields | What they say | Prefix |
 |---|---|---|---|
 | Place | `organization`, `project`, `system`, `module_id`, `baseline`, `library`, `revision` | where the object lies; all objects of a module share them | no |
-| The object itself | `object_id`, `object_key`, `object_text`, `object_hid`, `object_heading` | who it is and what it says; every object has its own | `object_` |
+| The object itself | `object_id`, `object_key`, `object_text`, `object_title`, `object_hid`, `object_heading` | who it is and what it says; every object has its own | `object_` |
 | Attributes | `level`, `feature`, `status`, `safety`, … | properties to filter and compute by | no |
 
 The version belongs to the object itself. Every object has its own, so it is no place. It counts
@@ -740,3 +740,4 @@ Markdown table, and the rules would be kept apart from every other requirement.
 | 17.1.1 | 2026-11-17 | Keys without a leading zero | #679 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 18.1.1 | 2026-11-23 | The version in the schema: no `allocated`; The allocation: by requirements of the architecture | #714 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 19.1.1 | 2026-11-23 | Where a suspect link blocks: a missing link blocks nothing | #719 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 20.1.1 | 2026-12-20 | The version in the schema: `object_title` | treporting/trace#353 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
