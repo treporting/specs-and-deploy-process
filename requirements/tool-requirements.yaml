@@ -41,14 +41,12 @@ requirements:
   status: approved
   verification_method: [demonstration]
 - object_key: TOOL_4
-  object_version: '3.2.4'
+  object_version: '3.2.5'
   feature: reviews
   object_text: create the skeleton of a review for a set of objects whose kind has review criteria in
     `reviews/`, with the criteria of their level and the revision of each, as a record with the
     version 1.1.1 and the status open
   source_ids: [REG_ISO15288_2@1.1.1]
-  rationale: the automatic support of the review - it gathers the criteria of the level and the revision
-    of each object, so that the reviewer does not copy them by hand and makes no mistake there
   priority: 'medium'
   platform_launch: treporting = 1_tools
   safety: ''
