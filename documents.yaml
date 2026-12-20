@@ -38,8 +38,8 @@ documents:
 - name: formats.md
   type: document
   object_version: '63.1.1'
-  object_hash: '8342531'
-  status: draft
+  object_hash: 'd8db582'
+  status: approved
   verification_method: [review]
 - name: reviews/README.md
   type: document
