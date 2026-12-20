@@ -678,6 +678,17 @@ back: `TOOL` and 1 give `TOOL_1`. Every schema takes this form.
 **Why**: `object_id` is a number, as in the model; a leading zero is lost in it, and `TOOL_01`
 would come back as `TOOL_1`.
 
+**Decision**: a number appears once in its document, whatever its prefix. A document with more than
+one prefix counts on across them, e.g. `HAZ_7`, then `HAZC_8`.
+
+**Why**: the number is the `object_id`, unique within its document; `HAZ_1` and `HAZC_1` would be
+one object.
+
+**Rejected**:
+
+- each prefix counting from 1, the prefix made part of the `object_id`, e.g. by an offset - too
+  complicated for a number a person reads and writes
+
 **Rejected**:
 
 - two or more digits, from 01 on (up to version 41.1.1) - a key could not be made again from its
@@ -1222,3 +1233,4 @@ review, which code does not pass on its own.
 | 60.1.1 | 2026-11-30 | Reviews: file once in the head of a review result | #730 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 61.1.1 | 2026-12-05 | System architecture, Software architecture: an interface named by its kind, then who offers it and who uses it; the heading of its section the name alone | #744 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 62.1.1 | 2026-12-20 | Fields, System architecture, Software architecture, Software design: a requirement names its uplinks or gives a rationale, never both | #758 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 63.1.1 | 2026-12-20 | Ids: a number appears once in its document, whatever its prefix | treporting/specs-and-deploy-product#268 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
