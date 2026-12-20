@@ -178,7 +178,9 @@ holds only what the author writes:
   software requirement, a tool requirement, a control of a hazard - and of an element of the
   architecture, where it helps: why it stands, for instance derived from the view of
   its level (ISO29148, clause 5.2.8). The top - user needs, regulatory requirements, hazards -
-  has no uplinks.
+  has no uplinks. A requirement names its uplinks or gives a rationale, never both: a reason
+  several requirements share stands as a rationale of its own (`ARCR_n`, `SAR_n`), which they
+  name as uplink.
 - **status** of every requirement: one of the values of section Status values; a requirement
   starts as `draft` and is approved only after its review (PROC_13).
 - **verification_method** of every requirement, a list - a requirement may be verified in more
@@ -699,8 +701,8 @@ revision of this repo holds them with the new keys.
   interfaces and the models, told apart by their `kind`; `requirements` - the requirements of the
   architecture on them (`ARC_n`); `decisions` - its rationale and decisions (`ARCR_n`, `ARCD_n`)
 - a requirement of the architecture names a system requirement, a rationale or a decision as
-  uplink, or gives a rationale; it names in `component` the subsystem that meets it, by its repo,
-  and in `interface` the interface it is met over, where there is one
+  uplink or gives a rationale, never both; it names in `component` the subsystem that meets it,
+  by its repo, and in `interface` the interface it is met over, where there is one
 - a rationale and a decision have a `status`, as a requirement has; a requirement names one as
   uplink, as it names any uplink, once it is approved
 - an interface is named by its kind, then the subsystem that offers it and the one that uses it:
@@ -827,8 +829,8 @@ every other object of the list.
   `requirements` - the requirements of the software architecture on them (`SA_n`); `decisions` -
   its rationale and decisions (`SAR_n`, `SAD_n`)
 - a requirement of the software architecture names a software requirement, a rationale or a
-  decision as uplink, or gives a rationale; it names in `component` the component that meets it,
-  and in `interface` the interface it is met over, where there is one
+  decision as uplink or gives a rationale, never both; it names in `component` the component
+  that meets it, and in `interface` the interface it is met over, where there is one
 - an interface between components is named as one between subsystems, by the components:
   `<kind> <offers> - <uses>`
 
@@ -872,8 +874,8 @@ requirements of the level above down onto them. One form serves both, and a tool
   `trace/gaps` - and `requirements` - the requirements of the software design on them (`SD_n`)
 - where it has none, the units trace to the software requirements directly through
   `@implements`
-- a requirement of the software design names a requirement of the software architecture as uplink,
-  or gives a rationale; it names in `component` the module that meets it, by its path
+- a requirement of the software design names a requirement of the software architecture as uplink
+  or gives a rationale, never both; it names in `component` the module that meets it, by its path
 - the units, the source files of a module, are set by the annotation only and stand in no file
 - `design/software-design.md` describes the modules, where there is a software design
 
@@ -1219,3 +1221,4 @@ review, which code does not pass on its own.
 | 59.1.1 | 2026-11-29 | Fields: feature on every level from r1 to r7, optional, `''` allowed | #731 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 60.1.1 | 2026-11-30 | Reviews: file once in the head of a review result | #730 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 61.1.1 | 2026-12-05 | System architecture, Software architecture: an interface named by its kind, then who offers it and who uses it; the heading of its section the name alone | #744 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 62.1.1 | 2026-12-20 | Fields, System architecture, Software architecture, Software design: a requirement names its uplinks or gives a rationale, never both | #758 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
