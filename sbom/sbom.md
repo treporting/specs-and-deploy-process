@@ -21,7 +21,7 @@ licence and its PURL. It is written by the tool sbom (TOOL_21) and not edited by
 
 | PURL | Name | Version | Licence |
 |---|---|---|---|
-| pkg:github/treporting/specs-and-deploy-process@T051 | specs-and-deploy-process | T051 | Apache-2.0 |
+| pkg:github/treporting/specs-and-deploy-process@T052 | specs-and-deploy-process | T052 | Apache-2.0 |
 
 ## Open
 
@@ -39,3 +39,4 @@ licence and its PURL. It is written by the tool sbom (TOOL_21) and not edited by
 | 6.1.1 | 2026-12-02 | T0491 | #739 | sbom add906f |
 | 7.1.1 | 2026-12-10 | T050 | #752 | sbom add906f |
 | 8.1.1 | 2026-12-15 | T051 | #756 | sbom add906f |
+| 9.1.1 | 2026-12-21 | T052 | #763 | sbom add906f |
