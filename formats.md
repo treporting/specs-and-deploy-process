@@ -19,7 +19,7 @@ maturity, introductions - stays in Markdown beside it and refers to the YAML.
 | r2 | `requirements/system-requirements.yaml` (SYS) | `requirements/system-requirements.md` | specs-and-deploy-product |
 | r3 | `architecture/system-architecture.yaml` (ARC) | `architecture/system-architecture.md` | specs-and-deploy-product |
 | r2 | `requirements/tool-requirements.yaml` (TOOL) | `requirements/tool-requirements.md` | specs-and-deploy-process |
-| r5 | `requirements/software-requirements.yaml` (SR) | `requirements/software-requirements.md` | the subsystem; in tools `software-requirements.yaml`, explained in its README.md |
+| r5 | `requirements/software-requirements.yaml` (SR) | `requirements/software-requirements.md` | the subsystem; in tools explained in its README.md |
 | r6 | `architecture/software-architecture.yaml` (SA) | `architecture/software-architecture.md` | the subsystem |
 | r7 | `design/software-design.yaml` (SD) | `design/software-design.md` | the subsystem |
 | r1tc, r2tc, r3tc | `testcases/<test level>.yaml` (TC), one file per test level; see Test cases | the explanation of their requirements | specs-and-deploy-product |
@@ -274,7 +274,7 @@ reviewed against.
 
 | type | Holds | Level | Files |
 |---|---|---|---|
-| requirements | requirements | r1, r2, r5 | `requirements/*.yaml`; in tools `software-requirements.yaml` |
+| requirements | requirements | r1, r2, r5 | `requirements/*.yaml` |
 | testcases | test cases | r1tc to r7tc | `testcases/*.yaml` |
 | architecture | the system architecture, the software architecture of a subsystem | r3, r6 | `architecture/system-architecture.yaml`, `architecture/software-architecture.yaml` |
 | design | the software design of a subsystem | r7 | `design/software-design.yaml` |
@@ -1234,3 +1234,4 @@ review, which code does not pass on its own.
 | 61.1.1 | 2026-12-05 | System architecture, Software architecture: an interface named by its kind, then who offers it and who uses it; the heading of its section the name alone | #744 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 62.1.1 | 2026-12-20 | Fields, System architecture, Software architecture, Software design: a requirement names its uplinks or gives a rationale, never both | #758 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 63.1.1 | 2026-12-20 | Ids: a number appears once in its document, whatever its prefix | treporting/specs-and-deploy-product#268 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 64.1.1 | 2026-12-22 | Requirements, The head of a file: the software requirements of tools in requirements/software-requirements.yaml, as in every subsystem | treporting/tools#137 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
