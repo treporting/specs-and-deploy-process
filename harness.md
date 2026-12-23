@@ -33,17 +33,16 @@ generated from it whenever it changes, and names the hash of its content, `git h
 levels.yaml`. The levels of the product are in
 [levels.yaml of specs-and-deploy-product](https://github.com/treporting/specs-and-deploy-product/blob/main/levels.yaml) (#637).
 
-<!-- generated from levels.yaml@9de2f4e - do not edit -->
-**Table process & tools** - the levels of our process and of our tools, each by the level of the product it stands for, generated from levels.yaml@9de2f4e
+<!-- generated from levels.yaml@f8cf58e - do not edit -->
+**Table process & tools** - the levels of our process and of our tools, each by the level of the product it stands for, generated from levels.yaml@f8cf58e
 
 | Level | Key | Name | Abbreviation | Description | Reference | Data |
 |---|---|---|---|---|---|---|
 | n1 | n1 | regulatory requirements | REG | the clauses of the standards and laws to be met: regulatory requirements (REG) | ISO12207, clause 6.4.2 - stakeholder needs and requirements definition | - |
 | r2 | r2 | tool requirements | TOOL | the requirements of the tools of our work, which are not part of the product (TOOL) | - | - |
 | r5 | r5 | software requirements | SR | software requirements (SR) of the tools, in the repo tools | ISO12207, clause 6.4.3 - software requirements definition | - |
-| sc1 | sc1 | source code, function coverage | SC | the source code, measured by the share of its functions the tests call | ISO29119-4, clause 5.3 - structure-based test design | - |
-| oc1 | oc1 | object code, function coverage | OC | the functions of the source code in the built binary, measured by the share of them the tests call | ISO29119-4, clause 5.3 - structure-based test design | - |
-| oc2 | oc2 | object code, statement coverage | OC | the functions of the source code in the built binary, measured by the share of their statements the tests run | ISO29119-4, clause 5.3 - structure-based test design | - |
+| sc1 | sc1 | source code | SC | the source code, with the coverage the tests reach on it, e.g. function and statement coverage | ISO29119-4, clause 5.3 - structure-based test design | - |
+| oc1 | oc1 | object code | OC | the functions of the source code in the built binary, with the coverage the tests reach on them, e.g. function and statement coverage | ISO29119-4, clause 5.3 - structure-based test design | - |
 | r5tc | r5tc | subsystem test | SwVal | the tools against their SR | ISO29119 | made in the test |
 | r5tp | r5tp | subsystem test procedure | SwVal TP | the tests of the tools in Go that carry out the test cases of r5tc, or verify an SR directly | ISO29119 | - |
 | r5tr | r5tr | subsystem test result | SwVal TR | the result of a run of a test procedure of r5tp | ISO29119 | - |
@@ -289,3 +288,4 @@ as soon as possible (PROC_7)
 | 37.1.1 | 2026-11-23 | Table rules: PROC_23, a link and an obsolete object | #711 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 38.1.1 | 2026-11-24 | Table maturity: steps 5 and 10 left out without requirements of r6, steps 6 and 9 without r7 | #724 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 39.1.1 | 2026-12-03 | Platform and launches: 2_demo, 3_selfhosted, 3_demo | #742 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 40.1.1 | 2026-12-23 | Levels: oc2 gone; sc1 and oc1 named by their kind of code, the coverage in the level it was measured at | #766 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
