@@ -39,7 +39,7 @@ documents:
   type: document
   object_version: '65.1.1'
   object_hash: 'cf48737'
-  status: draft
+  status: approved
   verification_method: [review]
 - name: reviews/README.md
   type: document
