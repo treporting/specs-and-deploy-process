@@ -154,11 +154,12 @@ holds only what the author writes:
 | context | `organization`, `project`, `baseline`, `library`, `system`, `module_id`, `revision` | the extractor: repo, file, commit, tag | no |
 | derived | `istatus`, `mstatus`, `mpriority`, `msafety`, `mplatform_launch`, `mfeature`, `mfunction`, `parentOf`, `assignedTo`, `unit` | the import | never |
 
-- **function** is the class of a user need, the question it answers (STATUS, TRACE, ..., USE;
-  user-needs.md); a requirement below takes it from its parent into `mfunction` where its own is
-  empty. A rule has the function `rules`: no user need stands above it.
-- **feature** may stand on every level from r1 to r7; it may be left out or be `''`. A requirement
-  below takes it from its parent into `mfeature` where its own is empty.
+- **function** is the kind of a user need, ANSWERS or QUALITIES (user-needs.md); a requirement
+  below takes it from its parent into `mfunction` where its own is empty. A rule has the function
+  `rules`: no user need stands above it.
+- **feature** may stand on every level from r1 to r7; it may be left out or be `''`. Of a user
+  need it is the class, the question the need answers, e.g. Status, Trace or Use (user-needs.md). A
+  requirement below takes it from its parent into `mfeature` where its own is empty.
 - **component** names the part of the breakdown that meets a requirement. What it means depends
   on the level: on r3 the subsystem, by its repo; on r5 and r6 the component of r6; on r7 the
   module, by its path in the code (section Breakdown).
@@ -1235,3 +1236,4 @@ review, which code does not pass on its own.
 | 62.1.1 | 2026-12-20 | Fields, System architecture, Software architecture, Software design: a requirement names its uplinks or gives a rationale, never both | #758 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 63.1.1 | 2026-12-20 | Ids: a number appears once in its document, whatever its prefix | treporting/specs-and-deploy-product#268 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
 | 64.1.1 | 2026-12-22 | Requirements, The head of a file: the software requirements of tools in requirements/software-requirements.yaml, as in every subsystem | treporting/tools#137 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
+| 65.1.1 | 2026-12-31 | Fields: function the kind of a user need, ANSWERS or QUALITIES; feature its class, e.g. Status, Trace or Use | #769 | Claude Opus 5.5, author; Mathias Fischer, reviewer |
